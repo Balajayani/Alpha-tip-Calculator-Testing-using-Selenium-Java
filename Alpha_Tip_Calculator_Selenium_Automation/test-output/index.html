@@ -1,0 +1,2187 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 10 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
+              <span class="suite-name border-failed">Default suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
+                    <span>C:\Users\2467409\AppData\Local\Temp\testng-eclipse-1130549538\testng-customsuite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">73 methods, 10 failed,   63 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Reset button is enabled only when changes exist&quot;, &quot;Reset behavior – Inputs, Outputs, and Enablement...)">runScenario("Reset button is enabled only when changes exist", "Reset behavior – Inputs, Outputs, and Enablement...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC015 - Number of people field does not accept numeric value equal to zero&quot;, &quot;Input Handling – Page...)">runScenario("TC015 - Number of people field does not accept numeric value equal to zero", "Input Handling – Page...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC008 - Correct inline error message should be displayed for invalid bill amount&quot;, &quot;Input Handling ...)">runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC017 - Correct inline error message for invalid number of people&quot;, &quot;Input Handling – Page visibili...)">runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Reset clears all input fields to defaults&quot;, &quot;Reset behavior – Inputs, Outputs, and Enablement&quot;)">runScenario("Reset clears all input fields to defaults", "Reset behavior – Inputs, Outputs, and Enablement")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC035 - Emoji/message/confetti appear only after confirmation and are cleared on Reset; slider rema...)">runScenario("TC035 - Emoji/message/confetti appear only after confirmation and are cleared on Reset; slider rema...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Default_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC026 - All monetary outputs always show exactly 2 decimal places&quot;, &quot;Calculation - Tip Percentage a...)">runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify dark mode persists across reloads via body.class&quot;, &quot;UI/UX &amp; Theme – Validate theme via body ...)">runScenario("Verify dark mode persists across reloads via body.class", "UI/UX & Theme – Validate theme via body ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings&quot;, &quot;Calculation - Tip Perce...)">runScenario("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings", "Calculation - Tip Perce...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC012 - Number of people field accepts positive numeric values greater than one&quot;, &quot;Input Handling –...)">runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC017 - Correct inline error message for invalid number of people&quot;, &quot;Input Handling – Page visibili...)">runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC024 - Total amount (Bill + Tip) is correct after submission&quot;, &quot;Calculation - Tip Percentage and M...)">runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify theme switch updates body.class&quot;, &quot;UI/UX &amp; Theme – Validate theme via body class only&quot;)">runScenario("Verify theme switch updates body.class", "UI/UX & Theme – Validate theme via body class only")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC004 - Bill amount accepts numeric value equal to one&quot;, &quot;Input Handling – Page visibility and inpu...)">runScenario("TC004 - Bill amount accepts numeric value equal to one", "Input Handling – Page visibility and inpu...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC012 - Number of people field accepts positive numeric values greater than one&quot;, &quot;Input Handling –...)">runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC028 - Clicking Cancel on the confirmation popup prevents results and keeps page state unchanged&quot;,...)">runScenario("TC028 - Clicking Cancel on the confirmation popup prevents results and keeps page state unchanged",...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC026 - All monetary outputs always show exactly 2 decimal places&quot;, &quot;Calculation - Tip Percentage a...)">runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC008 - Correct inline error message should be displayed for invalid bill amount&quot;, &quot;Input Handling ...)">runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC001 - Verify that Alpha Tip Calculator page is displayed&quot;, &quot;Input Handling – Page visibility and ...)">runScenario("TC001 - Verify that Alpha Tip Calculator page is displayed", "Input Handling – Page visibility and ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC021 - Tip percent is derived as rating × 2% after selecting a rating&quot;, &quot;Calculation - Tip Percent...)">runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC020 - Verify star rating is reflected on slider and vice versa&quot;, &quot;Input Handling – Page visibilit...)">runScenario("TC020 - Verify star rating is reflected on slider and vice versa", "Input Handling – Page visibilit...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC027 - Confirmation popup appears before any results after clicking Submit&quot;, &quot;User Interaction Flo...)">runScenario("TC027 - Confirmation popup appears before any results after clicking Submit", "User Interaction Flo...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC025 - Per person amount is correct after submission&quot;, &quot;Calculation - Tip Percentage and Monetary ...)">runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC026 - All monetary outputs always show exactly 2 decimal places&quot;, &quot;Calculation - Tip Percentage a...)">runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC025 - Per person amount is correct after submission&quot;, &quot;Calculation - Tip Percentage and Monetary ...)">runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC017 - Correct inline error message for invalid number of people&quot;, &quot;Input Handling – Page visibili...)">runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC006 - Bill amount does not accept zero value&quot;, &quot;Input Handling – Page visibility and input valida...)">runScenario("TC006 - Bill amount does not accept zero value", "Input Handling – Page visibility and input valida...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC013 - Number of people field accepts positive numeric value equal to one&quot;, &quot;Input Handling – Page...)">runScenario("TC013 - Number of people field accepts positive numeric value equal to one", "Input Handling – Page...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC023 - Tip amount calculation is correct after submission&quot;, &quot;Calculation - Tip Percentage and Mone...)">runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC024 - Total amount (Bill + Tip) is correct after submission&quot;, &quot;Calculation - Tip Percentage and M...)">runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC023 - Tip amount calculation is correct after submission&quot;, &quot;Calculation - Tip Percentage and Mone...)">runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC005 - Bill amount does not accept numeric values less than zero&quot;, &quot;Input Handling – Page visibili...)">runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC002 - Verify all required input fields are visible and enabled&quot;, &quot;Input Handling – Page visibilit...)">runScenario("TC002 - Verify all required input fields are visible and enabled", "Input Handling – Page visibilit...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC024 - Total amount (Bill + Tip) is correct after submission&quot;, &quot;Calculation - Tip Percentage and M...)">runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify &quot;Click Here&quot; opens FinanceBuzz article in new tab&quot;, &quot;External Integrations - FinanceBuzz lin...)">runScenario("Verify "Click Here" opens FinanceBuzz article in new tab", "External Integrations - FinanceBuzz lin...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC009 - Verify currency dropdown is displayed when clicked&quot;, &quot;Input Handling – Page visibility and ...)">runScenario("TC009 - Verify currency dropdown is displayed when clicked", "Input Handling – Page visibility and ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC029 - Clicking Submit on the popup triggers confetti and then displays the Output Panel&quot;, &quot;User I...)">runScenario("TC029 - Clicking Submit on the popup triggers confetti and then displays the Output Panel", "User I...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC010 - Verify correct currency symbol is displayed for selected currency&quot;, &quot;Input Handling – Page ...)">runScenario("TC010 - Verify correct currency symbol is displayed for selected currency", "Input Handling – Page ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC021 - Tip percent is derived as rating × 2% after selecting a rating&quot;, &quot;Calculation - Tip Percent...)">runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC008 - Correct inline error message should be displayed for invalid bill amount&quot;, &quot;Input Handling ...)">runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC012 - Number of people field accepts positive numeric values greater than one&quot;, &quot;Input Handling –...)">runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC023 - Tip amount calculation is correct after submission&quot;, &quot;Calculation - Tip Percentage and Mone...)">runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC005 - Bill amount does not accept numeric values less than zero&quot;, &quot;Input Handling – Page visibili...)">runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC021 - Tip percent is derived as rating × 2% after selecting a rating&quot;, &quot;Calculation - Tip Percent...)">runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify FinanceBuzz page loads successfully via keyboard&quot;, &quot;External Integrations - FinanceBuzz link...)">runScenario("Verify FinanceBuzz page loads successfully via keyboard", "External Integrations - FinanceBuzz link...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC005 - Bill amount does not accept numeric values less than zero&quot;, &quot;Input Handling – Page visibili...)">runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC019 - Verify chosen star rating is reflected correctly out of 10&quot;, &quot;Input Handling – Page visibil...)">runScenario("TC019 - Verify chosen star rating is reflected correctly out of 10", "Input Handling – Page visibil...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC018 - Verify that service rating is clickable&quot;, &quot;Input Handling – Page visibility and input valid...)">runScenario("TC018 - Verify that service rating is clickable", "Input Handling – Page visibility and input valid...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC038 - Currency symbol consistency across all outputs&quot;, &quot;Output display behaviors for ALPHA Tip Ca...)">runScenario("TC038 - Currency symbol consistency across all outputs", "Output display behaviors for ALPHA Tip Ca...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC039 - Output panel hidden before confirmation and visible only after confetti completes&quot;, &quot;Output...)">runScenario("TC039 - Output panel hidden before confirmation and visible only after confetti completes", "Output...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC025 - Per person amount is correct after submission&quot;, &quot;Calculation - Tip Percentage and Monetary ...)">runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC011 - Verify same currency selector is displayed across outputs&quot;, &quot;Input Handling – Page visibili...)">runScenario("TC011 - Verify same currency selector is displayed across outputs", "Input Handling – Page visibili...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Reset hides the result panel and clears inline errors&quot;, &quot;Reset behavior – Inputs, Outputs, and Enab...)">runScenario("Reset hides the result panel and clears inline errors", "Reset behavior – Inputs, Outputs, and Enab...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings&quot;, &quot;Calculation - Tip Perce...)">runScenario("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings", "Calculation - Tip Perce...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Default_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">
+                  </a> <!-- runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC007 - Bill amount does not accept invalid characters or empty input","Input Handling – Page visibility and input validation")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Results should not appear for invalid bill amount.
+Current bill value: [1e5]
+Captured inline error (if any): [] expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at steps.InputHandlingSteps.the_bill_amount_field_should_reject_the_value(InputHandlingSteps.java:464)
+	at ✽.the bill amount field should reject the value(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/input_handling.feature:79)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Reset button is enabled only when changes exist&quot;, &quot;Reset behavior – Inputs, Outputs, and Enablement...)">
+                  </a> <!-- runScenario("Reset button is enabled only when changes exist", "Reset behavior – Inputs, Outputs, and Enablement...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Reset button is enabled only when changes exist","Reset behavior – Inputs, Outputs, and Enablement")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Reset should be disabled on initial load (known bug — expected to fail today) expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at steps.ResetSteps.the_reset_button_should_be_disabled_on_initial_load(ResetSteps.java:164)
+	at ✽.the Reset button should be disabled on initial load(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/reset.feature:25)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">
+                  </a> <!-- runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC014 - Number of people field does not accept numeric values less than zero","Input Handling – Page visibility and input validation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: #people (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at steps.PeopleSteps.setPeopleValue(PeopleSteps.java:55)
+	at steps.PeopleSteps.i_enter_people_count_as(PeopleSteps.java:202)
+	at ✽.I enter people count as &quot;-10&quot;(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/input_handling.feature:172)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#people&quot;}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [675382e4c705e3e96dc59a94256fc5cc, findElement {value=#people, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2467409\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60295}, goog:processID: 3828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60295/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: accept, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 675382e4c705e3e96dc59a94256fc5cc
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:171)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:168)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at steps.PeopleSteps.setPeopleValue(PeopleSteps.java:55)
+	at steps.PeopleSteps.i_enter_people_count_as(PeopleSteps.java:202)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:81)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:53)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129)
+	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC015 - Number of people field does not accept numeric value equal to zero&quot;, &quot;Input Handling – Page...)">
+                  </a> <!-- runScenario("TC015 - Number of people field does not accept numeric value equal to zero", "Input Handling – Page...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC015 - Number of people field does not accept numeric value equal to zero","Input Handling – Page visibility and input validation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: #people (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at steps.PeopleSteps.setPeopleValue(PeopleSteps.java:55)
+	at steps.PeopleSteps.i_enter_people_count_as(PeopleSteps.java:202)
+	at ✽.I enter people count as &quot;0&quot;(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/input_handling.feature:188)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#people&quot;}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b302a00fb9ec17e2f4217c5ae058d003, findElement {value=#people, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2467409\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61834}, goog:processID: 8100, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61834/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: accept, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b302a00fb9ec17e2f4217c5ae058d003
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:171)
+	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:168)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at steps.PeopleSteps.setPeopleValue(PeopleSteps.java:55)
+	at steps.PeopleSteps.i_enter_people_count_as(PeopleSteps.java:202)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66)
+	at io.cucumber.java.Invoker.invoke(Invoker.java:24)
+	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47)
+	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)
+	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66)
+	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)
+	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10)
+	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:81)
+	at io.cucumber.core.runner.TestStep.run(TestStep.java:53)
+	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51)
+	at io.cucumber.core.runner.TestCase.run(TestCase.java:84)
+	at io.cucumber.core.runner.Runner.runPickle(Runner.java:75)
+	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:132)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136)
+	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:129)
+	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">
+                  </a> <!-- runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC016 - Number of people field rejects invalid inputs","Input Handling – Page visibility and input validation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for steps.PeopleSteps$$Lambda/0x00000202b24d29c0@7d2f0161 (tried for 9 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2467409\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60143}, goog:processID: 5608, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60143/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: accept, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a6699607ebb3607da7e1b64af4dade81
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at steps.PeopleSteps.the_people_count_field_should_reject_the_value(PeopleSteps.java:233)
+	at ✽.the people count field should reject the value(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/input_handling.feature:198)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC008 - Correct inline error message should be displayed for invalid bill amount&quot;, &quot;Input Handling ...)">
+                  </a> <!-- runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC008 - Correct inline error message should be displayed for invalid bill amount","Input Handling – Page visibility and input validation")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Results should not appear for invalid bill amount.
+Current bill value: [1e5]
+Captured inline error (if any): [] expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at steps.InputHandlingSteps.the_bill_amount_field_should_reject_the_value(InputHandlingSteps.java:464)
+	at ✽.the bill amount field should reject the value(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/input_handling.feature:96)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC017 - Correct inline error message for invalid number of people&quot;, &quot;Input Handling – Page visibili...)">
+                  </a> <!-- runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC017 - Correct inline error message for invalid number of people","Input Handling – Page visibility and input validation")</span>
+                  <div class="stack-trace">java.lang.AssertionError: No inline/invalid state rendered for people within timeout.
+	at org.testng.Assert.fail(Assert.java:111)
+	at steps.PeopleSteps.the_people_count_field_should_show_an_inline_error(PeopleSteps.java:286)
+	at ✽.the people count field should show an inline error(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/input_handling.feature:216)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">
+                  </a> <!-- runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC003 - Bill amount accepts numeric values greater than one","Input Handling – Page visibility and input validation")</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for steps.InputHandlingSteps$$Lambda/0x00000202b24d0000@2579d604 (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\2467409\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53205}, goog:processID: 26772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53205/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: accept, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b1a4ea4878aea883972811b1c57368d4
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at steps.InputHandlingSteps.waitForVisibleByDomState(InputHandlingSteps.java:87)
+	at steps.InputHandlingSteps.the_calculator_should_be_submitted_without_bill_amount_errors(InputHandlingSteps.java:420)
+	at ✽.the calculator should be submitted without bill amount errors(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/input_handling.feature:29)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Reset clears all input fields to defaults&quot;, &quot;Reset behavior – Inputs, Outputs, and Enablement&quot;)">
+                  </a> <!-- runScenario("Reset clears all input fields to defaults", "Reset behavior – Inputs, Outputs, and Enablement") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Reset clears all input fields to defaults","Reset behavior – Inputs, Outputs, and Enablement")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Slider should reset to value 1 expected [1] but found [7]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at steps.ResetSteps.all_input_fields_should_be_at_their_defaults(ResetSteps.java:105)
+	at ✽.all input fields should be at their defaults(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/reset.feature:11)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC035 - Emoji/message/confetti appear only after confirmation and are cleared on Reset; slider rema...)">
+                  </a> <!-- runScenario("TC035 - Emoji/message/confetti appear only after confirmation and are cleared on Reset; slider rema...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC035 - Emoji/message/confetti appear only after confirmation and are cleared on Reset; slider remains unchanged (known bug)","User Interaction Flow – Confirmation, Cancel, Confetti, and Reset")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Rating slider is a known bug; it remains unchanged and should not be forced to 1 here expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at steps.InputHandlingSteps.the_inputs_should_reset_to_defaults_except_the_rating_slider_remains_unchanged(InputHandlingSteps.java:508)
+	at ✽.the inputs should reset to defaults except the rating slider remains unchanged(file:///C:/Users/2467409/eclipse-workspace/Alpha_Tip_Calculator_Selenium_Automation/src/test/resources/features/user_interaction_flow.feature:60)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC026 - All monetary outputs always show exactly 2 decimal places&quot;, &quot;Calculation - Tip Percentage a...)">
+                  </a> <!-- runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC026 - All monetary outputs always show exactly 2 decimal places","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify dark mode persists across reloads via body.class&quot;, &quot;UI/UX &amp; Theme – Validate theme via body ...)">
+                  </a> <!-- runScenario("Verify dark mode persists across reloads via body.class", "UI/UX & Theme – Validate theme via body ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify dark mode persists across reloads via body.class","UI/UX & Theme – Validate theme via body class only")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings&quot;, &quot;Calculation - Tip Perce...)">
+                  </a> <!-- runScenario("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings", "Calculation - Tip Perce...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC012 - Number of people field accepts positive numeric values greater than one&quot;, &quot;Input Handling –...)">
+                  </a> <!-- runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC012 - Number of people field accepts positive numeric values greater than one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">
+                  </a> <!-- runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC016 - Number of people field rejects invalid inputs","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC017 - Correct inline error message for invalid number of people&quot;, &quot;Input Handling – Page visibili...)">
+                  </a> <!-- runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC017 - Correct inline error message for invalid number of people","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC024 - Total amount (Bill + Tip) is correct after submission&quot;, &quot;Calculation - Tip Percentage and M...)">
+                  </a> <!-- runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC024 - Total amount (Bill + Tip) is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify theme switch updates body.class&quot;, &quot;UI/UX &amp; Theme – Validate theme via body class only&quot;)">
+                  </a> <!-- runScenario("Verify theme switch updates body.class", "UI/UX & Theme – Validate theme via body class only") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify theme switch updates body.class","UI/UX & Theme – Validate theme via body class only")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC004 - Bill amount accepts numeric value equal to one&quot;, &quot;Input Handling – Page visibility and inpu...)">
+                  </a> <!-- runScenario("TC004 - Bill amount accepts numeric value equal to one", "Input Handling – Page visibility and inpu...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC004 - Bill amount accepts numeric value equal to one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC012 - Number of people field accepts positive numeric values greater than one&quot;, &quot;Input Handling –...)">
+                  </a> <!-- runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC012 - Number of people field accepts positive numeric values greater than one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC028 - Clicking Cancel on the confirmation popup prevents results and keeps page state unchanged&quot;,...)">
+                  </a> <!-- runScenario("TC028 - Clicking Cancel on the confirmation popup prevents results and keeps page state unchanged",...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC028 - Clicking Cancel on the confirmation popup prevents results and keeps page state unchanged","User Interaction Flow – Confirmation, Cancel, Confetti, and Reset")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC026 - All monetary outputs always show exactly 2 decimal places&quot;, &quot;Calculation - Tip Percentage a...)">
+                  </a> <!-- runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC026 - All monetary outputs always show exactly 2 decimal places","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">
+                  </a> <!-- runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC014 - Number of people field does not accept numeric values less than zero","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">
+                  </a> <!-- runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC007 - Bill amount does not accept invalid characters or empty input","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC008 - Correct inline error message should be displayed for invalid bill amount&quot;, &quot;Input Handling ...)">
+                  </a> <!-- runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC008 - Correct inline error message should be displayed for invalid bill amount","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC001 - Verify that Alpha Tip Calculator page is displayed&quot;, &quot;Input Handling – Page visibility and ...)">
+                  </a> <!-- runScenario("TC001 - Verify that Alpha Tip Calculator page is displayed", "Input Handling – Page visibility and ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC001 - Verify that Alpha Tip Calculator page is displayed","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">
+                  </a> <!-- runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC003 - Bill amount accepts numeric values greater than one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC021 - Tip percent is derived as rating × 2% after selecting a rating&quot;, &quot;Calculation - Tip Percent...)">
+                  </a> <!-- runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC021 - Tip percent is derived as rating × 2% after selecting a rating","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC020 - Verify star rating is reflected on slider and vice versa&quot;, &quot;Input Handling – Page visibilit...)">
+                  </a> <!-- runScenario("TC020 - Verify star rating is reflected on slider and vice versa", "Input Handling – Page visibilit...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC020 - Verify star rating is reflected on slider and vice versa","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC027 - Confirmation popup appears before any results after clicking Submit&quot;, &quot;User Interaction Flo...)">
+                  </a> <!-- runScenario("TC027 - Confirmation popup appears before any results after clicking Submit", "User Interaction Flo...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC027 - Confirmation popup appears before any results after clicking Submit","User Interaction Flow – Confirmation, Cancel, Confetti, and Reset")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC025 - Per person amount is correct after submission&quot;, &quot;Calculation - Tip Percentage and Monetary ...)">
+                  </a> <!-- runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC025 - Per person amount is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC026 - All monetary outputs always show exactly 2 decimal places&quot;, &quot;Calculation - Tip Percentage a...)">
+                  </a> <!-- runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC026 - All monetary outputs always show exactly 2 decimal places","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC025 - Per person amount is correct after submission&quot;, &quot;Calculation - Tip Percentage and Monetary ...)">
+                  </a> <!-- runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC025 - Per person amount is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">
+                  </a> <!-- runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC007 - Bill amount does not accept invalid characters or empty input","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC017 - Correct inline error message for invalid number of people&quot;, &quot;Input Handling – Page visibili...)">
+                  </a> <!-- runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC017 - Correct inline error message for invalid number of people","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC006 - Bill amount does not accept zero value&quot;, &quot;Input Handling – Page visibility and input valida...)">
+                  </a> <!-- runScenario("TC006 - Bill amount does not accept zero value", "Input Handling – Page visibility and input valida...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC006 - Bill amount does not accept zero value","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">
+                  </a> <!-- runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC003 - Bill amount accepts numeric values greater than one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC013 - Number of people field accepts positive numeric value equal to one&quot;, &quot;Input Handling – Page...)">
+                  </a> <!-- runScenario("TC013 - Number of people field accepts positive numeric value equal to one", "Input Handling – Page...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC013 - Number of people field accepts positive numeric value equal to one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">
+                  </a> <!-- runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC016 - Number of people field rejects invalid inputs","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC023 - Tip amount calculation is correct after submission&quot;, &quot;Calculation - Tip Percentage and Mone...)">
+                  </a> <!-- runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC023 - Tip amount calculation is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">
+                  </a> <!-- runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC007 - Bill amount does not accept invalid characters or empty input","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC024 - Total amount (Bill + Tip) is correct after submission&quot;, &quot;Calculation - Tip Percentage and M...)">
+                  </a> <!-- runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC024 - Total amount (Bill + Tip) is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC023 - Tip amount calculation is correct after submission&quot;, &quot;Calculation - Tip Percentage and Mone...)">
+                  </a> <!-- runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC023 - Tip amount calculation is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC005 - Bill amount does not accept numeric values less than zero&quot;, &quot;Input Handling – Page visibili...)">
+                  </a> <!-- runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC005 - Bill amount does not accept numeric values less than zero","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">
+                  </a> <!-- runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC014 - Number of people field does not accept numeric values less than zero","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC002 - Verify all required input fields are visible and enabled&quot;, &quot;Input Handling – Page visibilit...)">
+                  </a> <!-- runScenario("TC002 - Verify all required input fields are visible and enabled", "Input Handling – Page visibilit...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC002 - Verify all required input fields are visible and enabled","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC024 - Total amount (Bill + Tip) is correct after submission&quot;, &quot;Calculation - Tip Percentage and M...)">
+                  </a> <!-- runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC024 - Total amount (Bill + Tip) is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify &quot;Click Here&quot; opens FinanceBuzz article in new tab&quot;, &quot;External Integrations - FinanceBuzz lin...)">
+                  </a> <!-- runScenario("Verify "Click Here" opens FinanceBuzz article in new tab", "External Integrations - FinanceBuzz lin...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify "Click Here" opens FinanceBuzz article in new tab","External Integrations - FinanceBuzz link behavior")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC009 - Verify currency dropdown is displayed when clicked&quot;, &quot;Input Handling – Page visibility and ...)">
+                  </a> <!-- runScenario("TC009 - Verify currency dropdown is displayed when clicked", "Input Handling – Page visibility and ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC009 - Verify currency dropdown is displayed when clicked","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC029 - Clicking Submit on the popup triggers confetti and then displays the Output Panel&quot;, &quot;User I...)">
+                  </a> <!-- runScenario("TC029 - Clicking Submit on the popup triggers confetti and then displays the Output Panel", "User I...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC029 - Clicking Submit on the popup triggers confetti and then displays the Output Panel","User Interaction Flow – Confirmation, Cancel, Confetti, and Reset")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC010 - Verify correct currency symbol is displayed for selected currency&quot;, &quot;Input Handling – Page ...)">
+                  </a> <!-- runScenario("TC010 - Verify correct currency symbol is displayed for selected currency", "Input Handling – Page ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC010 - Verify correct currency symbol is displayed for selected currency","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC003 - Bill amount accepts numeric values greater than one&quot;, &quot;Input Handling – Page visibility and...)">
+                  </a> <!-- runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC003 - Bill amount accepts numeric values greater than one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC021 - Tip percent is derived as rating × 2% after selecting a rating&quot;, &quot;Calculation - Tip Percent...)">
+                  </a> <!-- runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC021 - Tip percent is derived as rating × 2% after selecting a rating","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC008 - Correct inline error message should be displayed for invalid bill amount&quot;, &quot;Input Handling ...)">
+                  </a> <!-- runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC008 - Correct inline error message should be displayed for invalid bill amount","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC012 - Number of people field accepts positive numeric values greater than one&quot;, &quot;Input Handling –...)">
+                  </a> <!-- runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC012 - Number of people field accepts positive numeric values greater than one","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">
+                  </a> <!-- runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC016 - Number of people field rejects invalid inputs","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC023 - Tip amount calculation is correct after submission&quot;, &quot;Calculation - Tip Percentage and Mone...)">
+                  </a> <!-- runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC023 - Tip amount calculation is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC005 - Bill amount does not accept numeric values less than zero&quot;, &quot;Input Handling – Page visibili...)">
+                  </a> <!-- runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC005 - Bill amount does not accept numeric values less than zero","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC021 - Tip percent is derived as rating × 2% after selecting a rating&quot;, &quot;Calculation - Tip Percent...)">
+                  </a> <!-- runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC021 - Tip percent is derived as rating × 2% after selecting a rating","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify FinanceBuzz page loads successfully via keyboard&quot;, &quot;External Integrations - FinanceBuzz link...)">
+                  </a> <!-- runScenario("Verify FinanceBuzz page loads successfully via keyboard", "External Integrations - FinanceBuzz link...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify FinanceBuzz page loads successfully via keyboard","External Integrations - FinanceBuzz link behavior")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC007 - Bill amount does not accept invalid characters or empty input&quot;, &quot;Input Handling – Page visi...)">
+                  </a> <!-- runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC007 - Bill amount does not accept invalid characters or empty input","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC005 - Bill amount does not accept numeric values less than zero&quot;, &quot;Input Handling – Page visibili...)">
+                  </a> <!-- runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC005 - Bill amount does not accept numeric values less than zero","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC019 - Verify chosen star rating is reflected correctly out of 10&quot;, &quot;Input Handling – Page visibil...)">
+                  </a> <!-- runScenario("TC019 - Verify chosen star rating is reflected correctly out of 10", "Input Handling – Page visibil...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC019 - Verify chosen star rating is reflected correctly out of 10","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC018 - Verify that service rating is clickable&quot;, &quot;Input Handling – Page visibility and input valid...)">
+                  </a> <!-- runScenario("TC018 - Verify that service rating is clickable", "Input Handling – Page visibility and input valid...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC018 - Verify that service rating is clickable","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC038 - Currency symbol consistency across all outputs&quot;, &quot;Output display behaviors for ALPHA Tip Ca...)">
+                  </a> <!-- runScenario("TC038 - Currency symbol consistency across all outputs", "Output display behaviors for ALPHA Tip Ca...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC038 - Currency symbol consistency across all outputs","Output display behaviors for ALPHA Tip Calculator")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC039 - Output panel hidden before confirmation and visible only after confetti completes&quot;, &quot;Output...)">
+                  </a> <!-- runScenario("TC039 - Output panel hidden before confirmation and visible only after confetti completes", "Output...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC039 - Output panel hidden before confirmation and visible only after confetti completes","Output display behaviors for ALPHA Tip Calculator")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC025 - Per person amount is correct after submission&quot;, &quot;Calculation - Tip Percentage and Monetary ...)">
+                  </a> <!-- runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC025 - Per person amount is correct after submission","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC011 - Verify same currency selector is displayed across outputs&quot;, &quot;Input Handling – Page visibili...)">
+                  </a> <!-- runScenario("TC011 - Verify same currency selector is displayed across outputs", "Input Handling – Page visibili...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC011 - Verify same currency selector is displayed across outputs","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">
+                  </a> <!-- runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC016 - Number of people field rejects invalid inputs","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC014 - Number of people field does not accept numeric values less than zero&quot;, &quot;Input Handling – Pa...)">
+                  </a> <!-- runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC014 - Number of people field does not accept numeric values less than zero","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Reset hides the result panel and clears inline errors&quot;, &quot;Reset behavior – Inputs, Outputs, and Enab...)">
+                  </a> <!-- runScenario("Reset hides the result panel and clears inline errors", "Reset behavior – Inputs, Outputs, and Enab...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Reset hides the result panel and clears inline errors","Reset behavior – Inputs, Outputs, and Enablement")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC016 - Number of people field rejects invalid inputs&quot;, &quot;Input Handling – Page visibility and input...)">
+                  </a> <!-- runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC016 - Number of people field rejects invalid inputs","Input Handling – Page visibility and input validation")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings&quot;, &quot;Calculation - Tip Perce...)">
+                  </a> <!-- runScenario("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings", "Calculation - Tip Perce...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings","Calculation - Tip Percentage and Monetary Calculations")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+        </div> <!-- panel Default_suite -->
+        <div panel-name="test-xml-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\2467409\AppData\Local\Temp\testng-eclipse-1130549538\testng-customsuite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;runners.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Default test --&gt;
+&lt;/suite&gt; &lt;!-- Default suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Default test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Default_suite');
+function tableData_Default_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(73);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'runners.TestRunner')
+data.setCell(0, 3, 380495);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'runners.TestRunner')
+data.setCell(1, 3, 276129);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'runners.TestRunner')
+data.setCell(2, 3, 262402);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'runners.TestRunner')
+data.setCell(3, 3, 252695);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'runners.TestRunner')
+data.setCell(4, 3, 149353);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'runners.TestRunner')
+data.setCell(5, 3, 129612);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'runners.TestRunner')
+data.setCell(6, 3, 121719);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'runners.TestRunner')
+data.setCell(7, 3, 108803);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'runners.TestRunner')
+data.setCell(8, 3, 108728);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'runners.TestRunner')
+data.setCell(9, 3, 88041);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'runners.TestRunner')
+data.setCell(10, 3, 80118);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'runners.TestRunner')
+data.setCell(11, 3, 80028);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'runners.TestRunner')
+data.setCell(12, 3, 75792);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'runners.TestRunner')
+data.setCell(13, 3, 74386);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'runners.TestRunner')
+data.setCell(14, 3, 74146);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'runScenario')
+data.setCell(15, 2, 'runners.TestRunner')
+data.setCell(15, 3, 69731);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'runScenario')
+data.setCell(16, 2, 'runners.TestRunner')
+data.setCell(16, 3, 64971);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'runScenario')
+data.setCell(17, 2, 'runners.TestRunner')
+data.setCell(17, 3, 64943);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'runScenario')
+data.setCell(18, 2, 'runners.TestRunner')
+data.setCell(18, 3, 61830);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'runScenario')
+data.setCell(19, 2, 'runners.TestRunner')
+data.setCell(19, 3, 60663);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'runScenario')
+data.setCell(20, 2, 'runners.TestRunner')
+data.setCell(20, 3, 58980);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'runScenario')
+data.setCell(21, 2, 'runners.TestRunner')
+data.setCell(21, 3, 56648);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'runScenario')
+data.setCell(22, 2, 'runners.TestRunner')
+data.setCell(22, 3, 55567);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'runScenario')
+data.setCell(23, 2, 'runners.TestRunner')
+data.setCell(23, 3, 54605);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'runScenario')
+data.setCell(24, 2, 'runners.TestRunner')
+data.setCell(24, 3, 53395);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'runScenario')
+data.setCell(25, 2, 'runners.TestRunner')
+data.setCell(25, 3, 50842);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'runScenario')
+data.setCell(26, 2, 'runners.TestRunner')
+data.setCell(26, 3, 47874);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'runScenario')
+data.setCell(27, 2, 'runners.TestRunner')
+data.setCell(27, 3, 46708);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'runScenario')
+data.setCell(28, 2, 'runners.TestRunner')
+data.setCell(28, 3, 44299);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'runScenario')
+data.setCell(29, 2, 'runners.TestRunner')
+data.setCell(29, 3, 41349);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'runScenario')
+data.setCell(30, 2, 'runners.TestRunner')
+data.setCell(30, 3, 38699);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'runScenario')
+data.setCell(31, 2, 'runners.TestRunner')
+data.setCell(31, 3, 32752);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'runScenario')
+data.setCell(32, 2, 'runners.TestRunner')
+data.setCell(32, 3, 30378);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'runScenario')
+data.setCell(33, 2, 'runners.TestRunner')
+data.setCell(33, 3, 30119);
+data.setCell(34, 0, 34)
+data.setCell(34, 1, 'runScenario')
+data.setCell(34, 2, 'runners.TestRunner')
+data.setCell(34, 3, 29487);
+data.setCell(35, 0, 35)
+data.setCell(35, 1, 'runScenario')
+data.setCell(35, 2, 'runners.TestRunner')
+data.setCell(35, 3, 29287);
+data.setCell(36, 0, 36)
+data.setCell(36, 1, 'runScenario')
+data.setCell(36, 2, 'runners.TestRunner')
+data.setCell(36, 3, 28229);
+data.setCell(37, 0, 37)
+data.setCell(37, 1, 'runScenario')
+data.setCell(37, 2, 'runners.TestRunner')
+data.setCell(37, 3, 27830);
+data.setCell(38, 0, 38)
+data.setCell(38, 1, 'runScenario')
+data.setCell(38, 2, 'runners.TestRunner')
+data.setCell(38, 3, 26528);
+data.setCell(39, 0, 39)
+data.setCell(39, 1, 'runScenario')
+data.setCell(39, 2, 'runners.TestRunner')
+data.setCell(39, 3, 26113);
+data.setCell(40, 0, 40)
+data.setCell(40, 1, 'runScenario')
+data.setCell(40, 2, 'runners.TestRunner')
+data.setCell(40, 3, 26075);
+data.setCell(41, 0, 41)
+data.setCell(41, 1, 'runScenario')
+data.setCell(41, 2, 'runners.TestRunner')
+data.setCell(41, 3, 25330);
+data.setCell(42, 0, 42)
+data.setCell(42, 1, 'runScenario')
+data.setCell(42, 2, 'runners.TestRunner')
+data.setCell(42, 3, 25299);
+data.setCell(43, 0, 43)
+data.setCell(43, 1, 'runScenario')
+data.setCell(43, 2, 'runners.TestRunner')
+data.setCell(43, 3, 25175);
+data.setCell(44, 0, 44)
+data.setCell(44, 1, 'runScenario')
+data.setCell(44, 2, 'runners.TestRunner')
+data.setCell(44, 3, 24735);
+data.setCell(45, 0, 45)
+data.setCell(45, 1, 'runScenario')
+data.setCell(45, 2, 'runners.TestRunner')
+data.setCell(45, 3, 24522);
+data.setCell(46, 0, 46)
+data.setCell(46, 1, 'runScenario')
+data.setCell(46, 2, 'runners.TestRunner')
+data.setCell(46, 3, 24456);
+data.setCell(47, 0, 47)
+data.setCell(47, 1, 'runScenario')
+data.setCell(47, 2, 'runners.TestRunner')
+data.setCell(47, 3, 23615);
+data.setCell(48, 0, 48)
+data.setCell(48, 1, 'runScenario')
+data.setCell(48, 2, 'runners.TestRunner')
+data.setCell(48, 3, 23336);
+data.setCell(49, 0, 49)
+data.setCell(49, 1, 'runScenario')
+data.setCell(49, 2, 'runners.TestRunner')
+data.setCell(49, 3, 23106);
+data.setCell(50, 0, 50)
+data.setCell(50, 1, 'runScenario')
+data.setCell(50, 2, 'runners.TestRunner')
+data.setCell(50, 3, 22916);
+data.setCell(51, 0, 51)
+data.setCell(51, 1, 'runScenario')
+data.setCell(51, 2, 'runners.TestRunner')
+data.setCell(51, 3, 22600);
+data.setCell(52, 0, 52)
+data.setCell(52, 1, 'runScenario')
+data.setCell(52, 2, 'runners.TestRunner')
+data.setCell(52, 3, 22323);
+data.setCell(53, 0, 53)
+data.setCell(53, 1, 'runScenario')
+data.setCell(53, 2, 'runners.TestRunner')
+data.setCell(53, 3, 21662);
+data.setCell(54, 0, 54)
+data.setCell(54, 1, 'runScenario')
+data.setCell(54, 2, 'runners.TestRunner')
+data.setCell(54, 3, 21266);
+data.setCell(55, 0, 55)
+data.setCell(55, 1, 'runScenario')
+data.setCell(55, 2, 'runners.TestRunner')
+data.setCell(55, 3, 21032);
+data.setCell(56, 0, 56)
+data.setCell(56, 1, 'runScenario')
+data.setCell(56, 2, 'runners.TestRunner')
+data.setCell(56, 3, 20476);
+data.setCell(57, 0, 57)
+data.setCell(57, 1, 'runScenario')
+data.setCell(57, 2, 'runners.TestRunner')
+data.setCell(57, 3, 19459);
+data.setCell(58, 0, 58)
+data.setCell(58, 1, 'runScenario')
+data.setCell(58, 2, 'runners.TestRunner')
+data.setCell(58, 3, 19014);
+data.setCell(59, 0, 59)
+data.setCell(59, 1, 'runScenario')
+data.setCell(59, 2, 'runners.TestRunner')
+data.setCell(59, 3, 18062);
+data.setCell(60, 0, 60)
+data.setCell(60, 1, 'runScenario')
+data.setCell(60, 2, 'runners.TestRunner')
+data.setCell(60, 3, 17356);
+data.setCell(61, 0, 61)
+data.setCell(61, 1, 'runScenario')
+data.setCell(61, 2, 'runners.TestRunner')
+data.setCell(61, 3, 16420);
+data.setCell(62, 0, 62)
+data.setCell(62, 1, 'runScenario')
+data.setCell(62, 2, 'runners.TestRunner')
+data.setCell(62, 3, 16248);
+data.setCell(63, 0, 63)
+data.setCell(63, 1, 'runScenario')
+data.setCell(63, 2, 'runners.TestRunner')
+data.setCell(63, 3, 16219);
+data.setCell(64, 0, 64)
+data.setCell(64, 1, 'runScenario')
+data.setCell(64, 2, 'runners.TestRunner')
+data.setCell(64, 3, 15970);
+data.setCell(65, 0, 65)
+data.setCell(65, 1, 'runScenario')
+data.setCell(65, 2, 'runners.TestRunner')
+data.setCell(65, 3, 15964);
+data.setCell(66, 0, 66)
+data.setCell(66, 1, 'runScenario')
+data.setCell(66, 2, 'runners.TestRunner')
+data.setCell(66, 3, 15718);
+data.setCell(67, 0, 67)
+data.setCell(67, 1, 'runScenario')
+data.setCell(67, 2, 'runners.TestRunner')
+data.setCell(67, 3, 14640);
+data.setCell(68, 0, 68)
+data.setCell(68, 1, 'runScenario')
+data.setCell(68, 2, 'runners.TestRunner')
+data.setCell(68, 3, 14246);
+data.setCell(69, 0, 69)
+data.setCell(69, 1, 'runScenario')
+data.setCell(69, 2, 'runners.TestRunner')
+data.setCell(69, 3, 13643);
+data.setCell(70, 0, 70)
+data.setCell(70, 1, 'runScenario')
+data.setCell(70, 2, 'runners.TestRunner')
+data.setCell(70, 3, 13419);
+data.setCell(71, 0, 71)
+data.setCell(71, 1, 'runScenario')
+data.setCell(71, 2, 'runners.TestRunner')
+data.setCell(71, 3, 9977);
+data.setCell(72, 0, 72)
+data.setCell(72, 1, 'runScenario')
+data.setCell(72, 2, 'runners.TestRunner')
+data.setCell(72, 3, 9633);
+window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 hours</span>
+              <div id="times-div-Default_suite">
+              </div> <!-- times-div-Default_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">runners.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@42e870ea)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...)</span>
+                <span class="method-start">2211 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...)</span>
+                <span class="method-start">27546 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC021 - Tip percent is derived as rating × 2% after selecting a rating", "Calculation - Tip Percent...)</span>
+                <span class="method-start">50147 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings", "Calculation - Tip Perce...)</span>
+                <span class="method-start">74679 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC022 - Tip percent stays within 2% to 20% inclusive for min/max ratings", "Calculation - Tip Perce...)</span>
+                <span class="method-start">84656 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...)</span>
+                <span class="method-start">94290 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...)</span>
+                <span class="method-start">123578 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC023 - Tip amount calculation is correct after submission", "Calculation - Tip Percentage and Mone...)</span>
+                <span class="method-start">164928 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...)</span>
+                <span class="method-start">188264 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...)</span>
+                <span class="method-start">239106 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC024 - Total amount (Bill + Tip) is correct after submission", "Calculation - Tip Percentage and M...)</span>
+                <span class="method-start">261429 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...)</span>
+                <span class="method-start">289272 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...)</span>
+                <span class="method-start">344846 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC025 - Per person amount is correct after submission", "Calculation - Tip Percentage and Monetary ...)</span>
+                <span class="method-start">389146 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...)</span>
+                <span class="method-start">443756 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...)</span>
+                <span class="method-start">508701 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC026 - All monetary outputs always show exactly 2 decimal places", "Calculation - Tip Percentage a...)</span>
+                <span class="method-start">547405 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC038 - Currency symbol consistency across all outputs", "Output display behaviors for ALPHA Tip Ca...)</span>
+                <span class="method-start">800105 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC039 - Output panel hidden before confirmation and visible only after confetti completes", "Output...)</span>
+                <span class="method-start">826183 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify "Click Here" opens FinanceBuzz article in new tab", "External Integrations - FinanceBuzz lin...)</span>
+                <span class="method-start">856305 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify FinanceBuzz page loads successfully via keyboard", "External Integrations - FinanceBuzz link...)</span>
+                <span class="method-start">918140 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC001 - Verify that Alpha Tip Calculator page is displayed", "Input Handling – Page visibility and ...)</span>
+                <span class="method-start">983117 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC002 - Verify all required input fields are visible and enabled", "Input Handling – Page visibilit...)</span>
+                <span class="method-start">996544 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</span>
+                <span class="method-start">1011188 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</span>
+                <span class="method-start">1034297 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</span>
+                <span class="method-start">1055567 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC003 - Bill amount accepts numeric values greater than one", "Input Handling – Page visibility and...)</span>
+                <span class="method-start">1125305 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC004 - Bill amount accepts numeric value equal to one", "Input Handling – Page visibility and inpu...)</span>
+                <span class="method-start">1234112 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...)</span>
+                <span class="method-start">1308260 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...)</span>
+                <span class="method-start">1384054 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC005 - Bill amount does not accept numeric values less than zero", "Input Handling – Page visibili...)</span>
+                <span class="method-start">1464172 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC006 - Bill amount does not accept zero value", "Input Handling – Page visibility and input valida...)</span>
+                <span class="method-start">1512047 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</span>
+                <span class="method-start">1633766 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</span>
+                <span class="method-start">1721810 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</span>
+                <span class="method-start">1851423 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</span>
+                <span class="method-start">2113825 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC007 - Bill amount does not accept invalid characters or empty input", "Input Handling – Page visi...)</span>
+                <span class="method-start">2134860 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...)</span>
+                <span class="method-start">2209248 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...)</span>
+                <span class="method-start">2242002 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC008 - Correct inline error message should be displayed for invalid bill amount", "Input Handling ...)</span>
+                <span class="method-start">2257721 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC009 - Verify currency dropdown is displayed when clicked", "Input Handling – Page visibility and ...)</span>
+                <span class="method-start">2311118 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC010 - Verify correct currency symbol is displayed for selected currency", "Input Handling – Page ...)</span>
+                <span class="method-start">2332783 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC011 - Verify same currency selector is displayed across outputs", "Input Handling – Page visibili...)</span>
+                <span class="method-start">2361013 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...)</span>
+                <span class="method-start">2391395 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...)</span>
+                <span class="method-start">2410412 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC012 - Number of people field accepts positive numeric values greater than one", "Input Handling –...)</span>
+                <span class="method-start">2457121 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC013 - Number of people field accepts positive numeric value equal to one", "Input Handling – Page...)</span>
+                <span class="method-start">2513771 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</span>
+                <span class="method-start">2534261 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</span>
+                <span class="method-start">2551618 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</span>
+                <span class="method-start">2700974 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC014 - Number of people field does not accept numeric values less than zero", "Input Handling – Pa...)</span>
+                <span class="method-start">2761639 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC015 - Number of people field does not accept numeric value equal to zero", "Input Handling – Page...)</span>
+                <span class="method-start">2841670 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</span>
+                <span class="method-start">2950401 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</span>
+                <span class="method-start">3330898 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</span>
+                <span class="method-start">3607028 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</span>
+                <span class="method-start">3632329 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</span>
+                <span class="method-start">3656787 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC016 - Number of people field rejects invalid inputs", "Input Handling – Page visibility and input...)</span>
+                <span class="method-start">3681524 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...)</span>
+                <span class="method-start">3740506 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...)</span>
+                <span class="method-start">3764123 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC017 - Correct inline error message for invalid number of people", "Input Handling – Page visibili...)</span>
+                <span class="method-start">3793613 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC018 - Verify that service rating is clickable", "Input Handling – Page visibility and input valid...)</span>
+                <span class="method-start">3809585 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC019 - Verify chosen star rating is reflected correctly out of 10", "Input Handling – Page visibil...)</span>
+                <span class="method-start">3832502 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC020 - Verify star rating is reflected on slider and vice versa", "Input Handling – Page visibilit...)</span>
+                <span class="method-start">3858617 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Reset clears all input fields to defaults", "Reset behavior – Inputs, Outputs, and Enablement")</span>
+                <span class="method-start">3874880 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Reset hides the result panel and clears inline errors", "Reset behavior – Inputs, Outputs, and Enab...)</span>
+                <span class="method-start">3888525 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Reset button is enabled only when changes exist", "Reset behavior – Inputs, Outputs, and Enablement...)</span>
+                <span class="method-start">3907984 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify theme switch updates body.class", "UI/UX & Theme – Validate theme via body class only")</span>
+                <span class="method-start">3922230 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify dark mode persists across reloads via body.class", "UI/UX & Theme – Validate theme via body ...)</span>
+                <span class="method-start">3938195 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC027 - Confirmation popup appears before any results after clicking Submit", "User Interaction Flo...)</span>
+                <span class="method-start">3954416 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC028 - Clicking Cancel on the confirmation popup prevents results and keeps page state unchanged",...)</span>
+                <span class="method-start">3970836 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("TC029 - Clicking Submit on the popup triggers confetti and then displays the Output Panel", "User I...)</span>
+                <span class="method-start">3988899 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("TC035 - Emoji/message/confetti appear only after confirmation and are cleared on Reset; slider rema...)</span>
+                <span class="method-start">4014075 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">4040608 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

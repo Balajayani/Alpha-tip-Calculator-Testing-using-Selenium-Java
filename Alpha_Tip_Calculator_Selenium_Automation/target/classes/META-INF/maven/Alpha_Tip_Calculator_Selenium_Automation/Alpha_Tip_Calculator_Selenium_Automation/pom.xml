@@ -1,0 +1,136 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>Alpha_Tip_Calculator_Selenium_Automation</groupId>
+  <artifactId>Alpha_Tip_Calculator_Selenium_Automation</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+
+  <name>ALPHA Tip Calculator - UI Automation</name>
+  <description>Maven + Selenium 4.35.0 + Cucumber JVM + TestNG + ExtentReports + SLF4J</description>
+
+  <properties>
+    <!-- Java runtime: switch to 21 by changing these two lines -->
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+    <!-- Lib versions -->
+    <selenium.version>4.35.0</selenium.version>
+    <testng.version>7.9.0</testng.version>
+    <cucumber.version>7.18.1</cucumber.version>
+    <webdrivermanager.version>5.9.2</webdrivermanager.version>
+
+    <extentreports.version>5.1.1</extentreports.version>
+    <extent.adapter.version>1.14.0</extent.adapter.version>
+
+    <!-- Default runtime properties (can be overridden with -D...) -->
+    <browser>chrome</browser>
+    <headless>false</headless>
+    <baseUrl>https://tipcal-navy.vercel.app/</baseUrl>
+  </properties>
+
+  <dependencies>
+    <!-- Selenium & WebDriverManager -->
+    <dependency>
+      <groupId>org.seleniumhq.selenium</groupId>
+      <artifactId>selenium-java</artifactId>
+      <version>${selenium.version}</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.github.bonigarcia</groupId>
+      <artifactId>webdrivermanager</artifactId>
+      <version>${webdrivermanager.version}</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- Cucumber JVM + TestNG -->
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-java</artifactId>
+      <version>${cucumber.version}</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-testng</artifactId>
+      <version>${cucumber.version}</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- TestNG -->
+    <dependency>
+      <groupId>org.testng</groupId>
+      <artifactId>testng</artifactId>
+      <version>${testng.version}</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- ExtentReports + Cucumber7 adapter -->
+    <dependency>
+      <groupId>com.aventstack</groupId>
+      <artifactId>extentreports</artifactId>
+      <version>${extentreports.version}</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>tech.grasshopper</groupId>
+      <artifactId>extentreports-cucumber7-adapter</artifactId>
+      <version>${extent.adapter.version}</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- Logging -->
+    <dependency>
+      <groupId>org.slf4j</groupId>
+      <artifactId>slf4j-api</artifactId>
+      <version>2.0.12</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>ch.qos.logback</groupId>
+      <artifactId>logback-classic</artifactId>
+      <version>1.5.6</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <!-- Compiler -->
+      <plugin>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.11.0</version>
+        <configuration>
+          <release>${maven.compiler.source}</release>
+        </configuration>
+      </plugin>
+
+      <!-- Surefire to run TestNG+Cucumber runners -->
+      <plugin>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.2.5</version>
+        <configuration>
+          <!-- Detect Cucumber TestNG runners named *Runner.java -->
+          <includes>
+            <include>**/*Runner.java</include>
+          </includes>
+
+          <!-- Default system properties (override via -Dprop=value) -->
+          <systemPropertyVariables>
+            <browser>${browser}</browser>
+            <headless>${headless}</headless>
+            <baseUrl>${baseUrl}</baseUrl>
+          </systemPropertyVariables>
+
+          <!-- Optional: run via testng.xml if you add one later -->
+          <!--
+          <suiteXmlFiles>
+            <suiteXmlFile>testng.xml</suiteXmlFile>
+          </suiteXmlFiles>
+          -->
+        </configuration>
+      </plugin>
+
+    </plugins>
+  </build>
+</project>
